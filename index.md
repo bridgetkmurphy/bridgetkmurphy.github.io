@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Plant Ecophysiology
-description: Bridget Murphy studies how trees respond and adapt to environmental change.
+description: Bridget K. Murphy studies how trees respond and acclimate to climate change
 ---
 <section class="hero">
   <div class="hero-shade"></div>
   <div class="hero-content">
-    <p class="eyebrow">PLANT ECOPHYSIOLOGY · FOREST RESPONSES TO GLOBAL CHANGE</p>
-    <h1>Understanding how trees respond to a changing climate.</h1>
-    <p class="hero-subtitle">Bridget Murphy · Postdoctoral Researcher · University of British Columbia</p>
+    <p class="eyebrow"> PLANT MOLECULAR PHYSIOLOGY · FOREST RESPONSES TO GLOBAL CHANGE</p>
+    <h1>Understanding how trees respond to a changing climate</h1>
+    <p class="hero-subtitle">Bridget K. Murphy · NSERC Postdoctoral Fellow · Michaletz Lab · University of British Columbia</p>
   </div>
 </section>
 
@@ -16,9 +16,9 @@ description: Bridget Murphy studies how trees respond and adapt to environmental
   <div class="section-label">01 / ABOUT</div>
   <div class="section-body">
     <h2>About Bridget</h2>
-    <p class="lead">I am a plant ecophysiologist interested in how trees respond and adapt to environmental change.</p>
-    <p>My research combines plant physiology, phenology, and molecular approaches to understand the mechanisms underlying conifer responses to changing environmental conditions. I am currently a postdoctoral researcher in the Department of Botany at the University of British Columbia.</p>
-    <p>My work focuses on photosynthesis, seasonal growth and acclimation, cold hardiness, and the physiological traits that contribute to climate resilience in trees.</p>
+    <p class="lead">I am a plant molecular physiologist interested in how temperate and boreal trees respond and adapt to environmental change.</p>
+    <p>My research combines plant physiology, microscopy, and molecular approaches to understand the mechanisms underlying conifer responses to changing climatic conditions. I am currently an NSERC postdoctoral fellow in Dr. Sean Michaletz's lab in the Department of Botany at the University of British Columbia.</p>
+    <p>My work focuses on photosynthesis, xylem development, gene expression and the physiological traits that contribute to climate resilience in trees.</p>
   </div>
 </section>
 
