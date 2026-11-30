@@ -1,0 +1,9 @@
+title: Bridget Murphy
+description: Plant ecophysiology and tree responses to environmental change
+url: "https://bridgetkmurphy.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+timezone: America/Vancouver
+plugins:
+  - jekyll-feed
