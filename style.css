@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+
+:root {
+  --ink: #26332d;
+  --muted: #66736b;
+  --green: #526c5b;
+  --line: #e4e9e4;
+  --paper: #fff;
+  --soft: #f5f7f4;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--ink); background: var(--paper);
+  font-family: "DM Sans", Arial, sans-serif; line-height: 1.75;
+  font-size: 15px;
+}
+a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #263f30; }
+.site-header {
+  max-width: 1120px; margin: 0 auto; padding: 22px 34px;
+  display: flex; justify-content: space-between; align-items: center; gap: 24px;
+}
+.site-name { color: var(--ink); font-size: 14px; font-weight: 700; letter-spacing: .14em; text-decoration: none; white-space: nowrap; }
+nav { display: flex; gap: 25px; flex-wrap: wrap; }
+nav a { color: #56645b; font-size: 13px; text-decoration: none; }
+nav a:hover { color: var(--ink); }
+.hero {
+  min-height: 440px; position: relative; display: flex; align-items: end;
+  background:
+    linear-gradient(90deg, rgba(17,31,24,.68), rgba(17,31,24,.12)),
+    linear-gradient(0deg, rgba(14,27,20,.42), rgba(14,27,20,.05)),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=85") center 48%/cover no-repeat;
+}
+.hero-content { position: relative; max-width: 1120px; width: 100%; margin: 0 auto; padding: 70px 34px 65px; color: white; }
+.eyebrow { font-size: 10px; letter-spacing: .19em; font-weight: 600; }
+h1 { font-family: "Playfair Display", Georgia, serif; font-size: clamp(36px, 5vw, 59px); line-height: 1.12; font-weight: 500; max-width: 700px; margin: 15px 0; }
+.hero-subtitle { color: rgba(255,255,255,.88); font-size: 13px; margin-top: 22px; }
+.content-section {
+  max-width: 1040px; margin: 0 auto; padding: 76px 34px;
+  display: grid; grid-template-columns: 175px minmax(0, 1fr); gap: 45px;
+  border-bottom: 1px solid var(--line);
+}
+.section-label { color: #849087; font-size: 10px; letter-spacing: .16em; font-weight: 700; padding-top: 11px; }
+.section-body { max-width: 740px; }
+h2 { font-family: "Playfair Display", Georgia, serif; font-size: 34px; line-height: 1.2; font-weight: 500; margin: 0 0 22px; }
+h3 { font-size: 18px; line-height: 1.35; font-weight: 600; margin: 0 0 10px; }
+p { margin: 0 0 17px; }
+.lead { font-size: 19px; line-height: 1.6; color: #42554a; }
+.section-intro { color: var(--muted); margin-bottom: 32px; }
+.research-item { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 25px; align-items: start; margin: 30px 0 38px; }
+.research-image { min-height: 145px; border-radius: 2px; background-size: cover; background-position: center; }
+.image-forest { background-image: url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=700&q=80"); }
+.image-needles { background-image: url("https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=700&q=80"); }
+.image-wood { background-image: url("https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=700&q=80"); }
+.publication { padding-left: 20px; border-left: 2px solid #dce5dd; margin: 26px 0; }
+.small-note { color: #879189; font-size: 12px; margin-top: 20px; }
+.text-link { display: inline-block; font-weight: 600; margin: 4px 0 12px; }
+.social-links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 24px; }
+.social-links a { font-size: 13px; }
+.contact-section { border-bottom: 0; }
+footer {
+  max-width: 1040px; margin: 0 auto; padding: 25px 34px 40px;
+  display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap;
+  color: #89938c; font-size: 11px;
+}
+code { background: var(--soft); padding: 2px 5px; }
+@media (max-width: 700px) {
+  .site-header { align-items: flex-start; flex-direction: column; padding: 18px 22px; }
+  nav { gap: 14px 20px; }
+  .hero { min-height: 390px; }
+  .hero-content { padding: 55px 23px 45px; }
+  .content-section { grid-template-columns: 1fr; gap: 10px; padding: 52px 23px; }
+  .section-label { padding-top: 0; }
+  .research-item { grid-template-columns: 1fr; gap: 15px; }
+  .research-image { min-height: 190px; }
+  footer { padding: 22px 23px 32px; }
+}
