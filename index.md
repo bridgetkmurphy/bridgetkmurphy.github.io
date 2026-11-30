@@ -1,0 +1,80 @@
+---
+layout: default
+title: Plant Ecophysiology
+description: Bridget Murphy studies how trees respond and adapt to environmental change.
+---
+<section class="hero">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow">PLANT ECOPHYSIOLOGY · FOREST RESPONSES TO GLOBAL CHANGE</p>
+    <h1>Understanding how trees respond to a changing climate.</h1>
+    <p class="hero-subtitle">Bridget Murphy · Postdoctoral Researcher · University of British Columbia</p>
+  </div>
+</section>
+
+<section class="content-section" id="about">
+  <div class="section-label">01 / ABOUT</div>
+  <div class="section-body">
+    <h2>About Bridget</h2>
+    <p class="lead">I am a plant ecophysiologist interested in how trees respond and adapt to environmental change.</p>
+    <p>My research combines plant physiology, phenology, and molecular approaches to understand the mechanisms underlying conifer responses to changing environmental conditions. I am currently a postdoctoral researcher in the Department of Botany at the University of British Columbia.</p>
+    <p>My work focuses on photosynthesis, seasonal growth and acclimation, cold hardiness, and the physiological traits that contribute to climate resilience in trees.</p>
+  </div>
+</section>
+
+<section class="content-section" id="research">
+  <div class="section-label">02 / RESEARCH</div>
+  <div class="section-body">
+    <h2>Research interests</h2>
+    <p class="section-intro">I study how environmental conditions shape the physiology, seasonal development, and resilience of conifer trees.</p>
+    <article class="research-item">
+      <div class="research-image image-forest" role="img" aria-label="Evergreen forest canopy"></div>
+      <div><h3>Climate responses and adaptation in white spruce</h3>
+      <p>How do warming and drought influence photosynthesis, growth, and seasonal acclimation? I use common-garden and field experiments to investigate variation among white spruce populations and families, with an interest in how genetic differences shape responses to future climates.</p></div>
+    </article>
+    <article class="research-item">
+      <div class="research-image image-needles" role="img" aria-label="Conifer needles"></div>
+      <div><h3>Seasonal phenology and cold acclimation</h3>
+      <p>I investigate how photoperiod and temperature regulate autumn photosynthetic downregulation, growth cessation, and the development of cold hardiness. An important goal is understanding how these seasonal processes respond to warmer autumn conditions.</p></div>
+    </article>
+    <article class="research-item">
+      <div class="research-image image-wood" role="img" aria-label="Forest and wood textures"></div>
+      <div><h3>Physiological mechanisms of climate resilience</h3>
+      <p>I am interested in the traits that help trees maintain function under warmer and drier conditions, including stomatal regulation, xylem structure and function, and physiological plasticity.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="content-section" id="publications">
+  <div class="section-label">03 / PUBLICATIONS</div>
+  <div class="section-body">
+    <h2>Selected publications</h2>
+    <p class="publication"><strong>Murphy, B. K.</strong>, Lorusso, S., Isabel, N., &amp; Ensminger, I. (2025). Contrasting effects of warming and drought on autumn phenology of photosynthesis and growth in white spruce. <em>Plant Physiology, 198</em>, kiaf217. <a href="https://doi.org/10.1093/plphys/kiaf217" target="_blank" rel="noopener">https://doi.org/10.1093/plphys/kiaf217</a></p>
+    <p class="publication"><strong>Murphy, B. K.</strong>, Perkins, N., Nagi, S., Wang, M., Muchos, A., Boyle, B., Isabel, N., &amp; Ensminger, I. (2026). Stomatal and xylem plasticity, not growth rate, determines white spruce resilience to warmer and drier climates. <em>bioRxiv</em> (preprint). <a href="https://doi.org/10.1101/2026.09.02.748918" target="_blank" rel="noopener">https://doi.org/10.1101/2026.09.02.748918</a></p>
+    <p class="small-note">This is a selected list. Add your complete publication list, Google Scholar, and ORCID links here when ready.</p>
+  </div>
+</section>
+
+<section class="content-section" id="cv">
+  <div class="section-label">04 / CV</div>
+  <div class="section-body">
+    <h2>Curriculum vitae</h2>
+    <p>For a summary of my academic training, research experience, publications, and awards, download my CV.</p>
+    <a class="text-link" href="{{ '/cv.pdf' | relative_url }}">Download CV (PDF) ↗</a>
+    <p class="small-note">Upload your current CV PDF to the repository root and name it <code>cv.pdf</code>.</p>
+  </div>
+</section>
+
+<section class="content-section contact-section" id="contact">
+  <div class="section-label">05 / CONTACT</div>
+  <div class="section-body">
+    <h2>Get in touch</h2>
+    <p>Department of Botany<br>University of British Columbia<br>Vancouver, British Columbia, Canada</p>
+    <p><a class="text-link" href="mailto:YOUR-EMAIL@ubc.ca">YOUR-EMAIL@ubc.ca</a></p>
+    <div class="social-links">
+      <a href="YOUR-GOOGLE-SCHOLAR-URL">Google Scholar</a>
+      <a href="YOUR-ORCID-URL">ORCID</a>
+      <a href="YOUR-LINKEDIN-URL">LinkedIn</a>
+    </div>
+  </div>
+</section>
