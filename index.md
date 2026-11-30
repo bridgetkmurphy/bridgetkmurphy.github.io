@@ -17,11 +17,10 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>About Bridget</h2>
     <p class="lead">I am a plant molecular physiologist interested in how temperate and boreal trees respond and adapt to environmental change.</p>
-    <p>My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. I am currently an NSERC Postdoctoral Fellow in the <a href="https://michaletzlab.org/" target="_blank" rel="noopener noreferrer">
+    <p>My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. </p>
+    <p>I am currently an NSERC Postdoctoral Fellow in the <a href="https://michaletzlab.org/" target="_blank" rel="noopener noreferrer">
   Michaletz Lab
-</a> in the Department of Botany at the University of British Columbia.</p>
-    <p>My work focuses on photosynthesis, xylem development, gene regulation, and local adaptation, with the goal of understanding the physiological traits that contribute to climate resilience in trees.</p>
-    <p>Before coming to UBC, I obtained my PhD in Cell and Systems Biology at the University of Toronto in the <a href="https://ensminger.csb.utoronto.ca/" target="_blank" rel="noopener noreferrer">
+</a> in the Department of Botany at the University of British Columbia. Before coming to UBC, I obtained my PhD in Cell and Systems Biology at the University of Toronto in the <a href="https://ensminger.csb.utoronto.ca/" target="_blank" rel="noopener noreferrer">
   Ensminger Lab
 </a>. </p>
   </div>
