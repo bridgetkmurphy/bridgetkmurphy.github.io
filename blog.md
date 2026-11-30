@@ -6,7 +6,7 @@ permalink: /blog/
 <section class="page-heading">
   <p class="eyebrow">FIELD NOTES · PLANT PHYSIOLOGY · ACADEMIC LIFE</p>
   <h1>Blog</h1>
-  <p class="section-intro">Research updates, plant physiology, methods, and notes from academic life.</p>
+  <p class="section-intro">Research updates, plant physiology, methods, and notes from an early career researcher.</p>
 </section>
 <section class="blog-list">
   {% assign posts = site.posts %}
