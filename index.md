@@ -21,6 +21,9 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   Michaletz Lab
 </a> in the Department of Botany at the University of British Columbia.</p>
     <p>My work focuses on photosynthesis, xylem development, gene regulation, and local adaptation, with the goal of understanding the physiological traits that contribute to climate resilience in trees.</p>
+    <p>Before coming to UBC, I obtained my PhD in Cell and Systems Biology at the University of Toronto in the <a href="https://ensminger.csb.utoronto.ca/" target="_blank" rel="noopener noreferrer">
+  Ensminger Lab
+</a>. </p>
   </div>
 </section>
 
