@@ -55,7 +55,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>Selected publications</h2>
     <p class="publication"><strong>Murphy, B. K.</strong>, Lorusso, S., Isabel, N., &amp; Ensminger, I. (2025). Contrasting effects of warming and drought on autumn phenology of photosynthesis and growth in white spruce. <em>Plant Physiology, 198</em>, kiaf217. <a href="https://doi.org/10.1093/plphys/kiaf217" target="_blank" rel="noopener">https://doi.org/10.1093/plphys/kiaf217</a></p>
-    <p class="publication"><strong>Murphy, B. K.</strong>, Perkins, N., Nagi, S., Wang, M., Muchos, A., Boyle, B., Isabel, N., &amp; Ensminger, I. (2026). Stomatal and xylem plasticity, not growth rate, determines white spruce resilience to warmer and drier climates. <em>bioRxiv</em> (preprint). <a href="https://doi.org/10.1101/2026.09.02.748918" target="_blank" rel="noopener">https://doi.org/10.1101/2026.09.02.748918</a></p>
+    <p class="publication"><strong>Murphy, B. K.</strong>, Perkins, N., Nagi, S., Wang, M., Muchos, A., Boyle, B., Isabel, N., &amp; Ensminger, I. (2026). Stomatal and xylem plasticity, not growth rate, determines white spruce resilience to warmer and drier climates. <em>bioRxiv</em> (preprint). <a href="https://doi.org/10.64898/2026.09.02.748918" target="_blank" rel="noopener">https://doi.org/10.64898/2026.09.02.748918</a></p> 
     <p class="small-note">This is a selected list. Add your complete publication list, Google Scholar, and ORCID links here when ready.</p>
   </div>
 </section>
