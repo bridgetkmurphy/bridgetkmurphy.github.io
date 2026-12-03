@@ -14,14 +14,14 @@ footer{max-width:1040px;margin:0 auto;padding:25px 34px 40px;display:flex;justif
 @media(max-width:700px){.site-header{align-items:flex-start;flex-direction:column;padding:18px 22px}nav{gap:14px 18px}.hero{min-height:390px}.hero-content{padding:55px 23px 45px}.content-section{grid-template-columns:1fr;gap:10px;padding:52px 23px}.section-label{padding-top:0}.research-item{grid-template-columns:1fr;gap:15px}.research-image{min-height:190px}footer{padding:22px 23px 32px}.page-heading{padding:48px 23px 20px}.blog-list{padding:10px 23px 55px}.blog-card{grid-template-columns:1fr;gap:15px}.blog-card img{height:200px}.post-page{padding:48px 23px 60px}}
 .about-details {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: 280px minmax(0, 1fr);
     gap: 2rem;
     align-items: start;
     margin-top: 2rem;
 }
 
 .about-image {
-    width: 220px;
+    width: 280px;
     aspect-ratio: 4 / 5;
     overflow: hidden;
     border-radius: 4px;
@@ -44,7 +44,7 @@ footer{max-width:1040px;margin:0 auto;padding:25px 34px 40px;display:flex;justif
     }
 
     .about-image {
-        width: 220px;
+        width: 280px;
         max-width: 100%;
     }
 }
