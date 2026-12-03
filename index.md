@@ -15,6 +15,10 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 <section class="content-section" id="about">
   <div class="section-label">01 / ABOUT</div>
   <div class="section-body">
+            <div class="about-image">
+            <img src="images/bridget-murphy.jpg"
+                 alt="Bridget Murphy in the field">
+        </div>
     <h2>About Bridget</h2>
     <p class="lead">I am a plant molecular physiologist interested in how temperate and boreal trees respond and adapt to environmental change.</p>
     <p>My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. Broadly, I am interested in the physiological and molecular mechanisms underlying plant stress tolerance, local adaptation, and phenotypic plasticity in forest trees.</p>
