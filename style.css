@@ -21,7 +21,7 @@ footer{max-width:1040px;margin:0 auto;padding:25px 34px 40px;display:flex;justif
 }
 
 .about-image {
-    width: 280px;
+    width: 300px;
     overflow: hidden;
     border-radius: 4px;
 }
@@ -39,7 +39,7 @@ footer{max-width:1040px;margin:0 auto;padding:25px 34px 40px;display:flex;justif
     }
 
     .about-image {
-        width: 280px;
+        width: 300px;
         max-width: 100%;
     }
 }
