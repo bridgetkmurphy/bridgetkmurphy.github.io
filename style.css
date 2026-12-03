@@ -15,13 +15,15 @@ footer{max-width:1040px;margin:0 auto;padding:25px 34px 40px;display:flex;justif
 .section-body:has(.about-image) {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-areas:
+        "photo heading"
+        "photo text";
     column-gap: 2rem;
     align-items: start;
 }
 
 .about-image {
-    grid-column: 1;
-    grid-row: 1 / span 4;
+    grid-area: photo;
     width: 220px;
     aspect-ratio: 4 / 5;
     overflow: hidden;
@@ -29,25 +31,23 @@ footer{max-width:1040px;margin:0 auto;padding:25px 34px 40px;display:flex;justif
 }
 
 .about-image img {
-    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
+}
+
+.section-body:has(.about-image) h2,
+.section-body:has(.about-image) p {
+    grid-column: 2;
 }
 
 @media (max-width: 700px) {
     .section-body:has(.about-image) {
-        grid-template-columns: 1fr;
+        display: block;
     }
 
     .about-image {
-        grid-column: 1;
-        grid-row: auto;
         margin-bottom: 1.5rem;
-    }
-}
-
-    .about-image {
-        grid-row: auto;
     }
 }
