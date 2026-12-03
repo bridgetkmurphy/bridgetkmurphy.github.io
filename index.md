@@ -15,21 +15,24 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 <section class="content-section" id="about">
   <div class="section-label">01 / ABOUT</div>
   <div class="section-body">
-            <div class="about-image">
-            <img src="images/bridget-murphy.JPG"
-                 alt="Bridget Murphy in the field">
-        </div>
     <h2>About Bridget</h2>
-    <p class="lead">I am a plant molecular physiologist interested in how temperate and boreal trees respond and adapt to environmental change.</p>
-    <p>My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. Broadly, I am interested in the physiological and molecular mechanisms underlying plant stress tolerance, local adaptation, and phenotypic plasticity in forest trees.</p>
-    <p> I am currently an NSERC Postdoctoral Fellow in the <a href="https://michaletzlab.org/" target="_blank" rel="noopener noreferrer">
-  Michaletz Lab
-</a> at the University of British Columbia, where I will be investigating species‑specific variation and plasticity in photosynthetic heat tolerance across boreal forest taxa. Before coming to UBC, I obtained my PhD in Cell and Systems Biology at the University of Toronto in the <a href="https://ensminger.csb.utoronto.ca/" target="_blank" rel="noopener noreferrer">
-  Ensminger Lab
-</a>, where I studied the physiological and molecular mechanisms underlying cold acclimation and abiotic stress tolerance in genetically distinct families of white spruce.</p>
-      <p>Prior to that, I earned an MSc in Biology from Western University, where I studied tree ecophysiology with Dr. Danielle Way and developed the physiological perspective that continues to shape my research on plant stress tolerance and climate adaptation. </p>
+    <p class="lead">
+      I am a plant molecular physiologist interested in how temperate and boreal trees respond and adapt to environmental change.
+    </p>
+    <div class="about-details">
+      <div class="about-image">
+        <img src="images/bridget-murphy.JPG"
+             alt="Bridget Murphy in the field">
+      </div>
+      <div class="about-text">
+        <p>My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. Broadly, I am interested in the physiological and molecular mechanisms underlying plant stress tolerance, local adaptation, and phenotypic plasticity in forest trees.</p>
+        <p>I am currently an NSERC Postdoctoral Fellow in the <a href="https://michaletzlab.org/" target="_blank" rel="noopener noreferrer">Michaletz Lab</a> at the University of British Columbia, where I will be investigating species-specific variation and plasticity in photosynthetic heat tolerance across boreal forest taxa. Before coming to UBC, I obtained my PhD in Cell and Systems Biology at the University of Toronto in the <a href="https://ensminger.csb.utoronto.ca/" target="_blank" rel="noopener noreferrer">Ensminger Lab</a>, where I studied the physiological and molecular mechanisms underlying cold acclimation and abiotic stress tolerance in genetically distinct families of white spruce.</p>
+        <p>Prior to that, I earned an MSc in Biology from Western University, where I studied tree ecophysiology with Dr. Danielle Way and developed the physiological perspective that continues to shape my research on plant stress tolerance and climate adaptation.</p>
+      </div>
+    </div>
   </div>
 </section>
+
 
 <section class="content-section" id="research">
   <div class="section-label">02 / RESEARCH</div>
