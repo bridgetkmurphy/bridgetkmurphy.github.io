@@ -16,7 +16,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-label">01 / ABOUT</div>
   <div class="section-body">
             <div class="about-image">
-            <img src="images/bridget-murphy.jpg"
+            <img src="images/bridget-murphy.JPG"
                  alt="Bridget Murphy in the field">
         </div>
     <h2>About Bridget</h2>
