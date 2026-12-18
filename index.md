@@ -95,10 +95,9 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
     <h2>Get in touch</h2>
     <p>Department of Botany<br>University of British Columbia<br>Vancouver, British Columbia, Canada</p>
     <p><a class="text-link" href="mailto:bridget.murphy@botany.ubc.ca">bridget.murphy@botany.ubc.ca</a></p>
-    <div class="social-links">
-      <a href="[https://scholar.google.com/citations?user=6ScZyvMAAAAJ&hl=en]">Google Scholar</a>
-      <a href="[https://orcid.org/0000-0002-3574-6764]">ORCID</a>
-      <a href="[https://www.linkedin.com/in/bridget-murphy-20917925a/]">LinkedIn</a>
-    </div>
-  </div>
+<div class="social-links">
+  <a href="https://scholar.google.com/citations?user=6ScZyvMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+  <a href="https://orcid.org/0000-0002-3574-6764" target="_blank" rel="noopener noreferrer">ORCID</a>
+  <a href="https://www.linkedin.com/in/bridget-murphy-20917925a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
 </section>
