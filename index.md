@@ -83,8 +83,8 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>Curriculum vitae</h2>
     <p>For a summary of my academic training, research experience, publications, and awards, download my CV.</p>
-    <a class="text-link" href="{{ '/cv.pdf' | relative_url }}">Download CV (v.2026_11_21) ↗</a>
-    <p class="small-note">Upload your current CV PDF to the repository root and name it <code>cv.pdf</code>.</p>
+    <a class="text-link" href="{{ '/cv.pdf' | relative_url }}">Download CV (PDF) ↗</a>
+    <p class="small-note">Last updated: 2026-11-21 <code>cv.pdf</code>.</p>
   </div>
 </section>
 
