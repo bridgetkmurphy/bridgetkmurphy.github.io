@@ -180,21 +180,22 @@ p {
 
 .research-item {
     display: grid;
-    grid-template-columns: 190px minmax(0, 1fr);
+    grid-template-columns: 280px minmax(0, 1fr);
     gap: 25px;
     align-items: start;
     margin: 30px 0 38px;
 }
 
 .research-image {
-    min-height: 145px;
-    border-radius: 2px;
+    width: 280px;
+    min-height: 190px;
+    border-radius: 4px;
     background-size: cover;
     background-position: center;
 }
 
 .image-forest {
-    background-image: url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=700&q=80");
+    background-image: url("images/Tamarack_HeatStress.jpeg");
 }
 
 .image-needles {
@@ -435,8 +436,9 @@ code {
     }
 
     .research-image {
-        min-height: 190px;
-    }
+    width: 100%;
+    min-height: 220px;
+}
 
     footer {
         padding: 22px 23px 32px;
