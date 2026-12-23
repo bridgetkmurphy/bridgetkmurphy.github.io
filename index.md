@@ -51,16 +51,35 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>Research interests</h2>
     <article class="research-item">
-  <div class="research-image"
-       role="img"
-       aria-label="Tamarack under heat stress"
-       style="background-image: url('images/Tamarack_HeatStress.jpeg');">
-  </div>
+
+    <img
+        src="images/Tamarack_HeatStress.jpeg"
+        alt="Tamarack exposed to heat stress"
+        class="research-image">
+
+    <div class="research-text">
+        <h3>Limits of Abiotic Stress Tolerance</h3>
+
+        <p>
+            As climate change increases the frequency and intensity of
+            extreme weather events, understanding the physiological limits
+            of plant stress tolerance is increasingly important. I am
+            interested in how tolerance to heat, freezing and drought
+            varies across species, populations and seasons, and what these
+            differences mean for the vulnerability of forests to climate change.
+        </p>
+
+        <p>
+            As part of my postdoctoral research at the University of British
+            Columbia, I am investigating seasonal trade-offs among freezing,
+            heat and drought tolerance in temperate trees. By comparing
+            evergreen and deciduous species, I hope to better understand
+            how different strategies for coping with environmental stress
+            shape tree responses to changing climates.
+        </p>
+    </div>
 </article>
-      <div><h3>Limits of Abiotic Stress Tolerance</h3>
-      <p>As climate change increases the frequency and intensity of extreme weather events, understanding the physiological limits of plant stress tolerance is increasingly important. I am interested in how tolerance to heat, freezing and drought varies across species, populations and seasons, and what these differences mean for the vulnerability of forests to climate change.</p>
-      <p>As part of my postdoctoral research at the University of British Columbia, I am investigating seasonal trade-offs among freezing, heat and drought tolerance in temperate trees. By comparing evergreen and deciduous species, I hope to better understand how different strategies for coping with environmental stress shape tree responses to changing climates.</p></div>
-    </article>
+
     <article class="research-item">
       <div class="research-image image-needles" role="img" aria-label="Conifer needles"></div>
       <div><h3>Seasonal phenology and cold acclimation</h3>
