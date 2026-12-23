@@ -181,29 +181,24 @@ p {
 .research-item {
     display: grid;
     grid-template-columns: 280px minmax(0, 1fr);
-    gap: 25px;
+    gap: 30px;
     align-items: start;
     margin: 30px 0 38px;
 }
 
 .research-image {
-    width: 280px;
-    min-height: 190px;
+    display: block;
+    width: 100%;
+    height: auto;
     border-radius: 4px;
-    background-size: cover;
-    background-position: center;
 }
 
-.image-forest {
-    background-image: url("images/Tamarack_HeatStress.jpeg");
+.research-text h3 {
+    margin-top: 0;
 }
 
-.image-needles {
-    background-image: url("https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=700&q=80");
-}
-
-.image-wood {
-    background-image: url("https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=700&q=80");
+.research-text p {
+    margin-bottom: 17px;
 }
 
 /* PUBLICATIONS */
@@ -430,16 +425,15 @@ code {
         padding-top: 0;
     }
 
-    .research-item {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    .research-image {
-    width: 100%;
-    min-height: 220px;
+.research-item {
+    grid-template-columns: 1fr;
+    gap: 15px;
 }
 
+.research-image {
+    width: 100%;
+    max-width: 100%;
+}
     footer {
         padding: 22px 23px 32px;
     }
