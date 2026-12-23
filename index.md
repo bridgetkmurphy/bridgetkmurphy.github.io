@@ -51,7 +51,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>Research interests</h2>
     <p class="section-intro">
-My research explores how trees respond and adapt to environmental change, from molecular and physiological mechanisms to variation among species and populations. I am particularly interested in understanding the processes that shape plant stress tolerance, climatic adaptation and resilience to global change. My work integrates plant physiology, molecular biology and bioinformatics, with a focus on temperate and boreal tree species.
+My research explores how trees respond and adapt to environmental change, from molecular and physiological mechanisms to variation among species and populations. I am particularly interested in understanding the processes that shape plant stress tolerance, climatic adaptation and resilience to global change. 
 </p>
     <article class="research-item">
   <div class="research-image"
