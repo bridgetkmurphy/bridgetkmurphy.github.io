@@ -54,7 +54,12 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 My research explores how trees respond and adapt to environmental change, from molecular and physiological mechanisms to variation among species and populations. I am particularly interested in understanding the processes that shape plant stress tolerance, climatic adaptation and resilience to global change. My work integrates plant physiology, molecular biology and bioinformatics, with a focus on temperate and boreal tree species.
 </p>
     <article class="research-item">
-      <div class="research-image image-forest" role="img" aria-label="Evergreen forest canopy"></div>
+  <div class="research-image"
+       role="img"
+       aria-label="Tamarack under heat stress"
+       style="background-image: url('images/Tamarack_HeatStress.jpeg');">
+  </div>
+</article>
       <div><h3>Limits of Abiotic Stress Tolerance</h3>
       <p>As climate change increases the frequency and intensity of extreme weather events, understanding the physiological limits of plant stress tolerance is increasingly important. I am interested in how tolerance to heat, freezing and drought varies across species, populations and seasons, and what these differences mean for the vulnerability of forests to climate change.</p>
       <p>As part of my postdoctoral research at the University of British Columbia, I am investigating seasonal trade-offs among freezing, heat and drought tolerance in temperate trees. By comparing evergreen and deciduous species, I hope to better understand how different strategies for coping with environmental stress shape tree responses to changing climates.</p></div>
