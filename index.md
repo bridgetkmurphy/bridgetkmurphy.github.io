@@ -72,8 +72,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
             As part of my postdoctoral research at UBC, I am investigating seasonal trade-offs among freezing,
             heat and drought tolerance in temperate trees. By comparing
             evergreen and deciduous species, I hope to better understand
-            how different strategies for coping with environmental stress
-            shape tree responses to changing climates.
+            how the leaf economic spectrum shapes tree responses to changing climates.
         </p>
     </div>
 </article>
