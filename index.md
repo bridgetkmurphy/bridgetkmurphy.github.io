@@ -63,7 +63,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
             As climate change increases the frequency and intensity of
             extreme weather events, understanding the physiological limits
             of plant stress tolerance is increasingly important. I am
-            interested in how tolerance to heat, freezing and drought
+            interested in how tolerance to abiotic stress
             varies across species, populations and seasons, and what these
             differences mean for the vulnerability of forests to climate change.
         </p>
