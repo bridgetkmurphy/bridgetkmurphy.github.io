@@ -22,11 +22,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
     <p class="lead">
       I am a plant molecular physiologist interested in how temperate and boreal trees respond and adapt to environmental change.
     </p>
-
-    <p>
-      My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. Broadly, I am interested in the physiological and molecular mechanisms underlying plant stress tolerance, local adaptation, and phenotypic plasticity in forest trees.
-    </p>
-
+    
     <div class="about-details">
       <div class="about-image">
         <img src="images/bridget-murphy.JPG"
@@ -50,6 +46,9 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-label">02 / RESEARCH</div>
   <div class="section-body">
     <h2>Research interests</h2>
+        <p>
+      My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. Broadly, I am interested in the physiological and molecular mechanisms underlying plant stress tolerance, local adaptation, and phenotypic plasticity in forest trees.
+    </p>
     <article class="research-item">
 
     <img
@@ -70,8 +69,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
         </p>
 
         <p>
-            As part of my postdoctoral research at the University of British
-            Columbia, I am investigating seasonal trade-offs among freezing,
+            As part of my postdoctoral research at UBC, I am investigating seasonal trade-offs among freezing,
             heat and drought tolerance in temperate trees. By comparing
             evergreen and deciduous species, I hope to better understand
             how different strategies for coping with environmental stress
