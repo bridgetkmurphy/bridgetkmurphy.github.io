@@ -50,11 +50,14 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-label">02 / RESEARCH</div>
   <div class="section-body">
     <h2>Research interests</h2>
-    <p class="section-intro">I study how environmental conditions shape the physiology, seasonal development, and resilience of conifer trees.</p>
+    <p class="section-intro">
+My research explores how trees respond and adapt to environmental change, from molecular and physiological mechanisms to variation among species and populations. I am particularly interested in understanding the processes that shape plant stress tolerance, climatic adaptation and resilience to global change. My work integrates plant physiology, molecular biology and bioinformatics, with a focus on temperate and boreal tree species.
+</p>
     <article class="research-item">
       <div class="research-image image-forest" role="img" aria-label="Evergreen forest canopy"></div>
-      <div><h3>Climate responses and adaptation in white spruce</h3>
-      <p>How do warming and drought influence photosynthesis, growth, and seasonal acclimation? I use common-garden and field experiments to investigate variation among white spruce populations and families, with an interest in how genetic differences shape responses to future climates.</p></div>
+      <div><h3>Limits of Abiotic Stress Tolerance</h3>
+      <p>As climate change increases the frequency and intensity of extreme weather events, understanding the physiological limits of plant stress tolerance is increasingly important. I am interested in how tolerance to heat, freezing and drought varies across species, populations and seasons, and what these differences mean for the vulnerability of forests to climate change.</p>
+      <p>As part of my postdoctoral research at the University of British Columbia, I am investigating seasonal trade-offs among freezing, heat and drought tolerance in temperate trees. By comparing evergreen and deciduous species, I hope to better understand how different strategies for coping with environmental stress shape tree responses to changing climates.</p></div>
     </article>
     <article class="research-item">
       <div class="research-image image-needles" role="img" aria-label="Conifer needles"></div>
