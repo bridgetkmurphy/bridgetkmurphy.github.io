@@ -77,11 +77,17 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
     </div>
 </article>
 
-    <article class="research-item">
-      <div class="research-image image-needles" role="img" aria-label="Conifer needles"></div>
+     <article class="research-item">
+
+    <img
+        src="images/WhiteSpruce_Winter.jpeg"
+        alt="Different white spruce families under a T-FACE experiment in the field during winter"
+        class="research-image">
+
+    <div class="research-text">
       <div><h3>Climate Adaptation in Conifers</h3>
-      <p>Conifer populations experience a wide range of climatic conditions across their geographic distributions, leading to local adaptation.</p></div>
-      <p>Conifer populations experience a wide range of climatic conditions across their geographic distributions, leading to local adaptation.</p></div>
+      <p>Conifer populations experience diverse climatic conditions across their geographic distributions, leading to local adaptation. Understanding how genetic variation and environmental conditions shape phenotypic traits is essential for predicting how populations will respond to climate change and informing climate-adaptive forest management strategies, including assisted migration and seed selection.</p></div>
+      <p>Across two field experiments, I examined how white spruce (<i>Picea glauca</i>) families from contrasting latitudes and growth strategies responded to warming and reduced rainfall. Latitudinal origin had a stronger impact than growth strategy, particularly on the timing of photosynthetic downregulation entering winter.</p></div>
     </article>
     <article class="research-item">
       <div class="research-image image-wood" role="img" aria-label="Forest and wood textures"></div>
