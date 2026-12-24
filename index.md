@@ -47,7 +47,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>Research interests</h2>
         <p>
-      My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. By identifying traits and gene networks that underlie climate resilience, my work will inform climate‑adaptive forest management and advance dynamic vegetation models beyond coarse plant functional types toward predictive, trait‑based frameworks.
+      My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions.
     </p>
     <article class="research-item">
 
@@ -86,7 +86,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 
     <div class="research-text">
       <div><h3>Climate Adaptation in Conifers</h3>
-      <p>Conifer populations experience diverse climatic conditions across their geographic distributions, leading to local adaptation. Understanding how genetic variation and environmental conditions shape phenotypic traits is essential for predicting how populations will respond to climate change and informing climate-adaptive forest management strategies, including assisted migration and seed selection.</p></div>
+      <p>Conifer populations experience diverse climatic conditions across their geographic distributions, leading to local adaptation. Understanding how genotype and environment interact to shape phenotypic traits is essential for predicting how populations will respond to climate change and informing climate-adaptive forest management strategies, including assisted migration and seed selection.</p></div>
       
       <p>Across two field experiments, I examined how white spruce (<i>Picea glauca</i>) families from contrasting latitudes and growth strategies responded to warming and reduced rainfall. Latitudinal origin had a stronger impact than growth strategy, particularly on the timing of photosynthetic downregulation entering winter.</p>
       </div>
@@ -101,7 +101,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 
     <div class="research-text">
       <div><h3>Physiological Mechanisms of Climate Resistance</h3>
-      <p>Understanding why some trees survive a changing climate while others do not requires investigating the physiological, anatomical and biochemical processes that maintain plant function and growth under stressful conditions. I am particularly interested in how plasticity in stomatal regulation, xylem anatomy and energy partitioning benefit plant performance and survival under warming and elevated CO₂.</p></div>
+      <p>Understanding why some trees survive a changing climate while others do not requires investigating the physiological, anatomical and biochemical processes that maintain plant function and growth under stressful conditions. I am particularly interested in how plasticity in stomatal regulation, xylem anatomy and energy partitioning can benefit plant performance and survival under warming and elevated CO₂.</p></div>
     </article>
   </div>
 </section>
