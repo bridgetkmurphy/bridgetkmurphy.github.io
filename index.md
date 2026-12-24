@@ -47,7 +47,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
   <div class="section-body">
     <h2>Research interests</h2>
         <p>
-      My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. Broadly, I am interested in the physiological and molecular mechanisms underlying plant stress tolerance, local adaptation, and phenotypic plasticity in forest trees.
+      My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions. By identifying traits and gene networks that underlie climate resilience, my work will inform climate‑adaptive forest management and advance dynamic vegetation models beyond coarse plant functional types toward predictive, trait‑based frameworks.
     </p>
     <article class="research-item">
 
@@ -79,8 +79,9 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 
     <article class="research-item">
       <div class="research-image image-needles" role="img" aria-label="Conifer needles"></div>
-      <div><h3>Seasonal phenology and cold acclimation</h3>
-      <p>I investigate how photoperiod and temperature regulate autumn photosynthetic downregulation, growth cessation, and the development of cold hardiness. An important goal is understanding how these seasonal processes respond to warmer autumn conditions.</p></div>
+      <div><h3>Climate Adaptation in Conifers</h3>
+      <p>Conifer populations experience a wide range of climatic conditions across their geographic distributions, leading to local adaptation.</p></div>
+      <p>Conifer populations experience a wide range of climatic conditions across their geographic distributions, leading to local adaptation.</p></div>
     </article>
     <article class="research-item">
       <div class="research-image image-wood" role="img" aria-label="Forest and wood textures"></div>
