@@ -93,9 +93,15 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
     </article>
     
     <article class="research-item">
-      <div class="research-image image-wood" role="img" aria-label="Forest and wood textures"></div>
-      <div><h3>Physiological mechanisms of climate resilience</h3>
-      <p>I am interested in the traits that help trees maintain function under warmer and drier conditions, including stomatal regulation, xylem structure and function, and physiological plasticity.</p></div>
+
+    #<img
+    #    src="images/WhiteSpruce_Winter.jpeg"
+    #    alt="Different white spruce families under a T-FACE experiment in the field during winter"
+    #    class="research-image">
+
+    <div class="research-text">
+      <div><h3>Physiological Mechanisms of Climate Resistance</h3>
+      <p>Understanding why some trees survive a changing climate while others do not requires investigating the physiological, anatomical and biochemical processes that maintain plant function and growth under stressful conditions. I am particularly interested in how plasticity in stomatal regulation, xylem anatomy and energy partitioning benefit plant performance and survival under warming and elevated CO₂.</p></div>
     </article>
   </div>
 </section>
