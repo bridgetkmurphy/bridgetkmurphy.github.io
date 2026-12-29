@@ -42,75 +42,87 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 
 
 
+
 <section class="content-section" id="research">
   <div class="section-label">02 / RESEARCH</div>
+
   <div class="section-body">
     <h2>Research interests</h2>
-        <p>
+
+    <p>
       My research combines plant physiology, microscopy, and molecular approaches to uncover the mechanisms that shape conifer responses to changing climatic conditions.
     </p>
+
     <article class="research-item">
 
-    <img
+      <img
         src="images/Tamarack_HeatStress.jpeg"
         alt="Tamarack exposed to heat stress"
         class="research-image">
 
-    <div class="research-text">
+      <div class="research-text">
         <h3>Limits of Abiotic Stress Tolerance</h3>
 
         <p>
-            As climate change increases the frequency and intensity of
-            extreme weather events, understanding the physiological limits
-            of plant stress tolerance is increasingly important. I am
-            interested in how tolerance to abiotic stress
-            varies across species, populations and seasons, and what these
-            differences mean for the vulnerability of forests to climate change.
+          As climate change increases the frequency and intensity of
+          extreme weather events, understanding the physiological limits
+          of plant stress tolerance is increasingly important. I am
+          interested in how tolerance to abiotic stress
+          varies across species, populations and seasons, and what these
+          differences mean for the vulnerability of forests to climate change.
         </p>
 
         <p>
-            As part of my postdoctoral research at UBC, I am investigating seasonal trade-offs among freezing,
-            heat and drought tolerance in temperate trees. By comparing
-            evergreen and deciduous species, I hope to better understand
-            how the leaf economic spectrum shapes tree responses to changing climates.
+          As part of my postdoctoral research at UBC, I am investigating seasonal trade-offs among freezing,
+          heat and drought tolerance in temperate trees. By comparing
+          evergreen and deciduous species, I hope to better understand
+          how the leaf economic spectrum shapes tree responses to changing climates.
         </p>
-    </div>
-</article>
+      </div>
 
-     <article class="research-item">
+    </article>
 
-    <img
+    <article class="research-item">
+
+      <img
         src="images/WhiteSpruce_Winter.jpeg"
         alt="Different white spruce families under a T-FACE experiment in the field during winter"
         class="research-image">
 
-    <div class="research-text">
-      <div><h3>Climate Adaptation in Conifers</h3>
-      <p>Conifer populations experience diverse climatic conditions across their geographic distributions, leading to local adaptation. Understanding how genotype and environment interact to shape phenotypic traits is essential for predicting how populations will respond to climate change and for informing climate-adaptive forest management strategies.</p></div>
-      
-      <p>Across two field experiments, I examined how white spruce (<i>Picea glauca</i>) families from contrasting latitudes and growth strategies responded to warming and reduced rainfall. Latitudinal origin had a stronger impact than growth strategy, particularly on the timing of photosynthetic downregulation entering winter.</p>
+      <div class="research-text">
+        <h3>Climate Adaptation in Conifers</h3>
+
+        <p>
+          Conifer populations experience diverse climatic conditions across their geographic distributions, leading to local adaptation. Understanding how genotype and environment interact to shape phenotypic traits is essential for predicting how populations will respond to climate change and for informing climate-adaptive forest management strategies.
+        </p>
+
+        <p>
+          Across two field experiments, I examined how white spruce (<i>Picea glauca</i>) families from contrasting latitudes and growth strategies responded to warming and reduced rainfall. Latitudinal origin had a stronger impact than growth strategy, particularly on the timing of photosynthetic downregulation entering winter.
+        </p>
       </div>
+
     </article>
-    
+
     <article class="research-item">
 
-    <img
+      <img
         src="images/XylemRings_K21.jpg"
         alt="Xylem cross-sections from a fast-growing white spruce family under control, rainout (RO), warming (W), and RO+W experimental field treatments"
         class="research-image">
-        
-<div class="research-text">
-  <h3>Physiological Mechanisms of Climate Resistance</h3>
 
-  <p>
-    Why are some trees better able to withstand a changing climate than others? Identifying the physiological, anatomical, and biochemical mechanisms that allow trees to maintain function and growth under environmental stress is essential for predicting forest responses to climate change and supporting the resilience of future forests.
-  </p>
-</div>
+      <div class="research-text">
+        <h3>Physiological Mechanisms of Climate Resistance</h3>
 
-</article>
+        <p>
+          Why are some trees better able to withstand a changing climate than others? Identifying the physiological, anatomical, and biochemical mechanisms that allow trees to maintain function and growth under environmental stress is essential for predicting forest responses to climate change and supporting the resilience of future forests.
+        </p>
+      </div>
 
-</div>
+    </article>
+
+  </div>
 </section>
+
 
 <section class="content-section" id="publications">
   <div class="section-label">03 / PUBLICATIONS</div>
