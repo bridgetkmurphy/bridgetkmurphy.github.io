@@ -94,10 +94,10 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
     
     <article class="research-item">
 
-    #<img
-    #    src="images/WhiteSpruce_Winter.jpeg"
-    #    alt="Different white spruce families under a T-FACE experiment in the field during winter"
-    #    class="research-image">
+    <img
+        src="images/XylemRings_K21.jpg"
+        alt="Xylem cross-sections from a fast-growing white spruce family under control, rainout (RO), warming (W), and RO+W experimental field treatments"
+        class="research-image">
 
     <div class="research-text">
       <div><h3>Physiological Mechanisms of Climate Resistance</h3>
