@@ -101,7 +101,7 @@ description: Bridget K. Murphy studies how trees respond and acclimate to climat
 
     <div class="research-text">
       <div><h3>Physiological Mechanisms of Climate Resistance</h3>
-      <p>Understanding why some trees survive a changing climate while others do not requires investigating the physiological, anatomical and biochemical processes that maintain plant function and growth under stressful conditions. I am particularly interested in how plasticity in stomatal regulation, xylem anatomy and energy partitioning can benefit plant performance and survival under warming and elevated CO₂.</p></div>
+      <p>Why are some trees better able to withstand a changing climate than others? Investigating the physiological, anatomical, and biochemical mechanisms that allow trees to maintain function and growth under environmental stress is essential for predicting forest responses to climate change and supporting the resilience of future forests.</p></div>
     </article>
   </div>
 </section>
